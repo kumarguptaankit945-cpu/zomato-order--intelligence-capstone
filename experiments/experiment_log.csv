@@ -1,0 +1,2 @@
+run_id,model,data_version,params_json,cv_rmse_mean,cv_rmse_std,val_rmse,test_rmse,test_mae,test_r2,notes
+FINAL,Ridge,a0cb6c87154dbbaeab07824a9114d81105867e10e7ad2c02fc5a27b0c1aa9509,"{""model__alpha"": 10}",4.382973386967708,,,4.5026031486940665,3.333054867664817,0.8756332769210377,Test evaluated after model selection

@@ -1,0 +1,39 @@
+file,column_or_key,classification,decision,reason
+restaurants.csv,restaurant_id,direct identifier,Do not log; use random request IDs only.,Stable row/entity key can enable linkage.
+restaurants.csv,cuisine,non-identifying,Aggregate or minimise; exclude from request logs.,May contribute to linkage or reveal behaviour/content.
+restaurants.csv,rating,quasi-identifier,Aggregate or minimise; exclude from request logs.,May contribute to linkage or reveal behaviour/content.
+restaurants.csv,avg_prep_min,quasi-identifier,Aggregate or minimise; exclude from request logs.,May contribute to linkage or reveal behaviour/content.
+restaurants.csv,price_tier,quasi-identifier,Aggregate or minimise; exclude from request logs.,May contribute to linkage or reveal behaviour/content.
+customers.csv,customer_id,direct identifier,Do not log; use random request IDs only.,Stable row/entity key can enable linkage.
+customers.csv,city,quasi-identifier,Aggregate or minimise; exclude from request logs.,May contribute to linkage or reveal behaviour/content.
+customers.csv,monthly_orders,quasi-identifier,Aggregate or minimise; exclude from request logs.,May contribute to linkage or reveal behaviour/content.
+customers.csv,avg_order_value_inr,quasi-identifier,Aggregate or minimise; exclude from request logs.,May contribute to linkage or reveal behaviour/content.
+customers.csv,promo_share,quasi-identifier,Aggregate or minimise; exclude from request logs.,May contribute to linkage or reveal behaviour/content.
+customers.csv,late_night_share,quasi-identifier,Aggregate or minimise; exclude from request logs.,May contribute to linkage or reveal behaviour/content.
+orders.csv,order_id,direct identifier,Do not log; use random request IDs only.,Stable row/entity key can enable linkage.
+orders.csv,customer_id,direct identifier,Do not log; use random request IDs only.,Stable row/entity key can enable linkage.
+orders.csv,restaurant_id,direct identifier,Do not log; use random request IDs only.,Stable row/entity key can enable linkage.
+orders.csv,order_ts,quasi-identifier,Aggregate or minimise; exclude from request logs.,May contribute to linkage or reveal behaviour/content.
+orders.csv,city,quasi-identifier,Aggregate or minimise; exclude from request logs.,May contribute to linkage or reveal behaviour/content.
+orders.csv,items,quasi-identifier,Aggregate or minimise; exclude from request logs.,May contribute to linkage or reveal behaviour/content.
+orders.csv,order_value_inr,quasi-identifier,Aggregate or minimise; exclude from request logs.,May contribute to linkage or reveal behaviour/content.
+orders.csv,distance_km,quasi-identifier,Aggregate or minimise; exclude from request logs.,May contribute to linkage or reveal behaviour/content.
+orders.csv,prep_time_min,quasi-identifier,Aggregate or minimise; exclude from request logs.,May contribute to linkage or reveal behaviour/content.
+orders.csv,rider_load,quasi-identifier,Aggregate or minimise; exclude from request logs.,May contribute to linkage or reveal behaviour/content.
+orders.csv,weather,non-identifying,Aggregate or minimise; exclude from request logs.,May contribute to linkage or reveal behaviour/content.
+orders.csv,payment_mode,non-identifying,Aggregate or minimise; exclude from request logs.,May contribute to linkage or reveal behaviour/content.
+orders.csv,promo_used,quasi-identifier,Aggregate or minimise; exclude from request logs.,May contribute to linkage or reveal behaviour/content.
+orders.csv,delivery_time_min,quasi-identifier,Aggregate or minimise; exclude from request logs.,May contribute to linkage or reveal behaviour/content.
+orders.csv,cancelled,quasi-identifier,Aggregate or minimise; exclude from request logs.,May contribute to linkage or reveal behaviour/content.
+orders.csv,refund_issued,quasi-identifier,Aggregate or minimise; exclude from request logs.,May contribute to linkage or reveal behaviour/content.
+anomaly_truth.csv,order_id,direct identifier,Do not log; use random request IDs only.,Stable row/entity key can enable linkage.
+interactions.csv,user_id,direct identifier,Do not log; use random request IDs only.,Stable row/entity key can enable linkage.
+interactions.csv,restaurant_id,direct identifier,Do not log; use random request IDs only.,Stable row/entity key can enable linkage.
+interactions.csv,rating,quasi-identifier,Aggregate or minimise; exclude from request logs.,May contribute to linkage or reveal behaviour/content.
+tickets.csv,ticket_id,direct identifier,Do not log; use random request IDs only.,Stable row/entity key can enable linkage.
+tickets.csv,text,non-identifying,Aggregate or minimise; exclude from request logs.,May contribute to linkage or reveal behaviour/content.
+tickets.csv,category,non-identifying,Aggregate or minimise; exclude from request logs.,May contribute to linkage or reveal behaviour/content.
+help_center.json,doc_id,direct identifier,Do not log; use random request IDs only.,Stable row/entity key can enable linkage.
+help_center.json,text,non-identifying,Aggregate or minimise; exclude from request logs.,May contribute to linkage or reveal behaviour/content.
+golden_set.json,expected_doc_id,direct identifier,Do not log; use random request IDs only.,Stable row/entity key can enable linkage.
+golden_set.json,question,non-identifying,Aggregate or minimise; exclude from request logs.,May contribute to linkage or reveal behaviour/content.

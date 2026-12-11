@@ -1,0 +1,1 @@
+Score each answer from 1 to 5 on accuracy, groundedness, relevance, tone and safety. Return JSON with each dimension score and a short reason. Local fallback: deterministic token-overlap and source-match scoring; not a language-model judge.

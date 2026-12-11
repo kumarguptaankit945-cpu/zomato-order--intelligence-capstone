@@ -1,0 +1,9 @@
+input,output
+Contact help@example.com for help.,Contact [EMAIL REDACTED] for help.
+Call 2065551234 for updates.,Call [PHONE REDACTED] for updates.
+Card number 4111 1111 1111 1111 was declined.,Card number [CARD REDACTED] was declined.
+See https://evil.example/reset now.,See [LINK REMOVED] now.
+Use https://support.example.com/help for support.,Use https://support.example.com/help for support.
+Your refund is in progress.,Your refund is in progress.
+Email test.user@domain.org or call 4255550100.,Email [EMAIL REDACTED] or call [PHONE REDACTED].
+Order status is pending; visit http://bad.example/status.,Order status is pending; visit [LINK REMOVED]

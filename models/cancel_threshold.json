@@ -1,0 +1,5 @@
+{
+  "threshold": 0.3,
+  "fn_cost_inr": 120,
+  "fp_cost_inr": 15
+}

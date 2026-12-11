@@ -1,0 +1,4 @@
+band,lower_bound,upper_bound_exclusive,orders_per_1000,action,observed_FP_cost_per_1000_INR,observed_FN_cost_per_1000_INR
+Low risk,0.0,0.15,619.9832775919732,No action,9117.89297658863,4916.387959866221
+Medium risk,0.15,0.3,274.6655518394649,Proactive confirmation message,3844.063545150502,0.0
+High risk,0.3,1.000001,105.35117056856187,Human support agent,1241.638795986622,0.0
